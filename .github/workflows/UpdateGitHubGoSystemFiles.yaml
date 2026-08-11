@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       templateUrl:
-        description: Template Repository URL (current is https://github.com/Aholstrup1-PersonalOrg/pr-test-2273-appsource-template@main)
+        description: Template Repository URL (current is https://github.com/OleWunschmann/AL-Go@enhance-customALGoFiles-feature)
         required: false
         default: ''
       downloadLatest:
@@ -26,7 +26,7 @@ on:
         type: string
         required: true
       templateUrl:
-        description: Template Repository URL (current is https://github.com/Aholstrup1-PersonalOrg/pr-test-2273-appsource-template@main)
+        description: Template Repository URL (current is https://github.com/OleWunschmann/AL-Go@enhance-customALGoFiles-feature)
         type: string
         required: false
         default: ''
