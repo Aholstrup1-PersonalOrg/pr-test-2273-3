@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OleWunschmann/AL-Go/enhance-customALGoFiles-feature/Actions/.Modules/settings.schema.json",
+  "country": "us",
+  "appSourceCopMandatoryAffixes": [
+    "<affix>"
+  ],
+  "appFolders": [],
+  "testFolders": [],
+  "bcptTestFolders": []
+}
